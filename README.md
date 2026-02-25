@@ -6,7 +6,7 @@ A full-stack web application built using Flask.
 - Add tasks
 - Update tasks
 - Delete tasks
-- Clean user interface
+- Simple and clean UI
 
 ## 🛠 Tech Stack
 - Python
@@ -15,6 +15,5 @@ A full-stack web application built using Flask.
 - Jinja Templates
 
 ## ▶ How to Run
-
 pip install flask
 python app.py
